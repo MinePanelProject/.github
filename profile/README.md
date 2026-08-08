@@ -23,6 +23,7 @@ One `docker compose up` brings up the full stack on your own hardware. No cloud.
 |------|-------------|--------|
 | [minepanel-backend](https://github.com/MinePanelProject/minepanel-backend) | NestJS REST + WebSocket API. Manages auth, Docker containers, server lifecycle. | 🟡 Active |
 | minepanel-frontend | React dashboard - multi-backend, connects to any self-hosted instance. | 🔜 Planned |
+| minepanel-mobile | KMP cross‑platform mobile app (iOS & Android) – player portal: browse servers, request access, view profiles & playtime, and get push notifications. | 🔜 Planned |
 
 ---
 
