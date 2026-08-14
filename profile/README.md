@@ -1,30 +1,22 @@
 <div align="center">
-  <img src="https://minepanel.xyz/og.png" alt="MinePanel" width="100%" />
+  <img src="https://minepanel.xyz/og.png" alt="MinePanel — self-hosted Minecraft server management" width="100%" />
 </div>
 
 <br/>
 
 <div align="center">
 
-**Open-source, self-hosted Minecraft server management panel.**
+**Open-source, self-hosted Minecraft server management.**
 One `docker compose up` brings up the full stack on your own hardware. No cloud. No lock-in.
 
-🌐 [minepanel.xyz](https://minepanel.xyz) &nbsp;·&nbsp; 📋 [Roadmap](https://minepanel.xyz/#roadmap)
+🌐 [minepanel.xyz](https://minepanel.xyz) · 📋 [Roadmap](https://minepanel.xyz/#roadmap) · 🐙 [Site repo](https://github.com/MinePanelProject/minepanel-site)
 
-![Phase 1 - WIP](https://img.shields.io/badge/Phase%201-Work%20in%20Progress-yellow?style=flat-square)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fminepanel.xyz&style=flat-square&label=minepanel.xyz&color=55d94a)](https://minepanel.xyz)
+[![Stars](https://img.shields.io/github/stars/MinePanelProject/minepanel-backend?style=flat-square&label=stars&color=69f45a)](https://github.com/MinePanelProject/minepanel-backend/stargazers)
+[![Open issues](https://img.shields.io/github/issues/MinePanelProject/minepanel-backend?style=flat-square&label=open%20issues&color=f5c451)](https://github.com/MinePanelProject/minepanel-backend/issues)
+[![Phase 1.5](https://img.shields.io/badge/Phase%201.5-In%20Progress-yellow?style=flat-square)](https://minepanel.xyz/#roadmap)
 
 </div>
-
----
-
-## Repositories
-
-| Repo | Description | Status |
-|------|-------------|--------|
-| [minepanel-backend](https://github.com/MinePanelProject/minepanel-backend) | NestJS REST + WebSocket API. Manages auth, Docker containers, server lifecycle. | 🟡 Active |
-| [minepanel-site](https://github.com/MinePanelProject/minepanel-site) | Static landing page for minepanel.xyz. Deployed on Cloudflare Pages, auto-deploys from `main`. | 🟡 Active |
-| minepanel-frontend | React dashboard - multi-backend, connects to any self-hosted instance. | 🔜 Planned |
-| minepanel-mobile | KMP cross‑platform mobile app (iOS & Android) – player portal: browse servers, request access, view profiles & playtime, and get push notifications. | 🔜 Planned |
 
 ---
 
@@ -32,11 +24,31 @@ One `docker compose up` brings up the full stack on your own hardware. No cloud.
 
 MinePanel lets you spin up and manage Minecraft servers from a clean web dashboard running entirely on your own hardware.
 
-- **Docker-native** - each server runs in an isolated container, rootless by default
-- **Multi-backend** - the hosted frontend at [minepanel.xyz](https://minepanel.xyz) connects to any number of independent self-hosted instances
-- **Automatic HTTPS** - Caddy is included in `docker-compose.yml`, just set your domain
-- **Role system** - ADMIN / MOD / USER with granular per-server permissions
-- **Real-time** - live server stats, console logs, and host metrics via WebSocket
+- **Docker-native** — each server runs in an isolated container, rootless by default
+- **Multi-backend** — the hosted frontend at [minepanel.xyz](https://minepanel.xyz) connects to any number of independent self-hosted instances
+- **Automatic HTTPS** — Caddy included in `docker-compose.yml`, just set your domain
+- **Role system** — ADMIN / MOD / USER with granular per-server permissions
+- **Real-time** — live server stats, console logs, and host metrics via WebSocket
+
+## Quick start
+
+```bash
+git clone https://github.com/MinePanelProject/minepanel-backend
+cd minepanel-backend
+cp .env.example .env
+docker compose up -d
+```
+
+> Full setup guide and live roadmap: [minepanel.xyz](https://minepanel.xyz)
+
+## Repositories
+
+| Repo | What it is | Status |
+|------|-----------|--------|
+| [minepanel-backend](https://github.com/MinePanelProject/minepanel-backend) | NestJS REST + WebSocket API — auth, Docker containers, server lifecycle | ● Active |
+| [minepanel-site](https://github.com/MinePanelProject/minepanel-site) | Static landing page, deployed on Cloudflare Pages | ● Active |
+| minepanel-frontend | React dashboard — multi-backend, connects to any self-hosted instance | ○ Planned |
+| minepanel-mobile | KMP app (iOS & Android) — player portal, push notifications, playtime | ○ Planned |
 
 ---
 
