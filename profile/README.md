@@ -25,7 +25,7 @@ One `docker compose up` brings up the full stack on your own hardware. No cloud.
 MinePanel lets you spin up and manage Minecraft servers from a clean web dashboard running entirely on your own hardware.
 
 - **Docker-native** — each server runs in an isolated container, rootless by default
-- **Multi-backend** — the hosted frontend at [minepanel.xyz](https://minepanel.xyz) connects to any number of independent self-hosted instances
+- **Multi-backend** — the hosted frontend at [app.minepanel.xyz](https://app.minepanel.xyz) connects to any number of independent self-hosted instances
 - **Automatic HTTPS** — Caddy included in `docker-compose.yml`, just set your domain
 - **Role system** — ADMIN / MOD / USER with granular per-server permissions
 - **Real-time** — live server stats, console logs, and host metrics via WebSocket
