@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://minepanel.xyz/og.png" alt="MinePanel — self-hosted Minecraft server management" width="100%" />
+  <img src="https://minepanel.xyz/og.png" alt="MinePanel - self-hosted Minecraft server management" width="100%" />
 </div>
 
 <br/>
@@ -24,11 +24,11 @@ One `docker compose up` brings up the full stack on your own hardware. No cloud.
 
 MinePanel lets you spin up and manage Minecraft servers from a clean web dashboard running entirely on your own hardware.
 
-- **Docker-native** — each server runs in an isolated container, rootful by default; rootless via `DOCKER_SOCKET`
-- **Multi-backend** — the planned hosted dashboard at [app.minepanel.xyz](https://app.minepanel.xyz) will connect to any number of independent self-hosted instances (hosted auth design still pending)
-- **Automatic HTTPS** — Caddy included in `docker-compose.yml`, just set your domain
-- **Role system** — ADMIN / MOD / USER with granular per-server permissions
-- **Real-time** — host metrics (CPU, RAM, disk) via WebSocket; per-server stats and console logs land in later phases
+- **Docker-native** - each server runs in an isolated container, rootful by default; rootless via `DOCKER_SOCKET`
+- **Multi-backend** - the planned hosted dashboard at [app.minepanel.xyz](https://app.minepanel.xyz) will connect to any number of independent self-hosted instances (hosted auth design still pending)
+- **Automatic HTTPS** - Caddy included in `docker-compose.yml`, just set your domain
+- **Role system** - ADMIN / MOD / USER with granular per-server permissions
+- **Real-time** - host metrics (CPU, RAM, disk) via WebSocket; per-server stats and console logs land in later phases
 
 ## Quick start
 
@@ -45,10 +45,10 @@ docker compose up -d
 
 | Repo | What it is | Status |
 |------|-----------|--------|
-| [minepanel-backend](https://github.com/MinePanelProject/minepanel-backend) | NestJS REST + WebSocket API — auth, Docker containers, server lifecycle | ● Active |
+| [minepanel-backend](https://github.com/MinePanelProject/minepanel-backend) | NestJS REST + WebSocket API - auth, Docker containers, server lifecycle | ● Active |
 | [minepanel-site](https://github.com/MinePanelProject/minepanel-site) | Static landing page, deployed on Cloudflare Pages | ● Active |
-| minepanel-pwa | Hosted web dashboard / installable PWA (static React SPA) at app.minepanel.xyz — multi-backend, connects to any self-hosted instance | ○ Planned — next repository, not created yet |
-| minepanel-mobile | KMP app (iOS & Android) — player portal, push notifications, playtime | ○ Planned |
+| minepanel-pwa | Hosted web dashboard / installable PWA (static React SPA) at app.minepanel.xyz - multi-backend, connects to any self-hosted instance | ○ Planned - next repository, not created yet |
+| minepanel-mobile | KMP app (iOS & Android) - player portal, push notifications, playtime | ○ Planned |
 
 ---
 
